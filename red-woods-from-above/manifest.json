@@ -1,0 +1,67 @@
+{
+  "manifest_version": 2,
+  "name": "Red Woods From Above",
+  "version": "1.0",
+  "description": "A slow aerial flight over a crimson forest, under dark translucent toolbars.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "red-woods-from-above@theme.local"
+    }
+  },
+  "theme": {
+    "images": {
+      "additional_backgrounds": [
+        "images/redwoods.svg"
+      ]
+    },
+    "properties": {
+      "additional_backgrounds_alignment": [
+        "left top"
+      ],
+      "additional_backgrounds_tiling": [
+        "repeat-x"
+      ],
+      "backgrounds_area": "top_toolbars",
+      "color_scheme": "dark",
+      "content_color_scheme": "auto"
+    },
+    "colors": {
+      "frame": "#0a0506",
+      "frame_inactive": "#0a0506",
+      "tab_background_text": "#f7eceb",
+      "tab_selected": "rgba(10,5,6,0.78)",
+      "tab_text": "#ffffff",
+      "tab_line": "#e0452f",
+      "tab_loading": "#ff7a52",
+      "toolbar": "rgba(10,5,6,0.58)",
+      "bookmark_text": "#f7eceb",
+      "icons": "#f7eceb",
+      "icons_attention": "#ff7a52",
+      "toolbar_top_separator": "rgba(0,0,0,0)",
+      "toolbar_bottom_separator": "rgba(255,120,90,0.18)",
+      "toolbar_field": "rgba(0,0,0,0.60)",
+      "toolbar_field_text": "#ffffff",
+      "toolbar_field_border": "rgba(255,140,110,0.16)",
+      "toolbar_field_focus": "#150a0b",
+      "toolbar_field_text_focus": "#ffffff",
+      "toolbar_field_border_focus": "#e0452f",
+      "toolbar_field_highlight": "#a32a1e",
+      "toolbar_field_highlight_text": "#ffffff",
+      "button_background_hover": "rgba(255,130,100,0.20)",
+      "button_background_active": "rgba(255,130,100,0.32)",
+      "popup": "#150a0b",
+      "popup_text": "#f7eceb",
+      "popup_border": "#3a1a18",
+      "popup_highlight": "#7d2018",
+      "popup_highlight_text": "#ffffff",
+      "sidebar": "#0f0708",
+      "sidebar_text": "#f7eceb",
+      "sidebar_border": "#2a1413",
+      "sidebar_highlight": "#7d2018",
+      "sidebar_highlight_text": "#ffffff",
+      "ntp_background": "#0a0506",
+      "ntp_card_background": "#1c0e0f",
+      "ntp_text": "#f7eceb"
+    }
+  }
+}

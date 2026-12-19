@@ -1,0 +1,67 @@
+{
+  "manifest_version": 2,
+  "name": "Saturday Morning Mayhem",
+  "version": "1.0",
+  "description": "An original cast of faded cartoon oddballs wandering behind your tabs, on a dark background.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "saturday-morning-mayhem@theme.local"
+    }
+  },
+  "theme": {
+    "images": {
+      "additional_backgrounds": [
+        "images/mayhem.svg"
+      ]
+    },
+    "properties": {
+      "additional_backgrounds_alignment": [
+        "right top"
+      ],
+      "additional_backgrounds_tiling": [
+        "no-repeat"
+      ],
+      "backgrounds_area": "top_toolbars",
+      "color_scheme": "dark",
+      "content_color_scheme": "auto"
+    },
+    "colors": {
+      "frame": "#0e0b1c",
+      "frame_inactive": "#0e0b1c",
+      "tab_background_text": "#f6f2ff",
+      "tab_selected": "rgba(38,28,72,0.94)",
+      "tab_text": "#ffffff",
+      "tab_line": "#ff5470",
+      "tab_loading": "#ffd34d",
+      "toolbar": "rgba(14,11,28,0.35)",
+      "bookmark_text": "#f6f2ff",
+      "icons": "#f6f2ff",
+      "icons_attention": "#ffd34d",
+      "toolbar_top_separator": "rgba(0,0,0,0)",
+      "toolbar_bottom_separator": "rgba(160,107,224,0.25)",
+      "toolbar_field": "rgba(12,9,24,0.92)",
+      "toolbar_field_text": "#ffffff",
+      "toolbar_field_border": "rgba(160,107,224,0.30)",
+      "toolbar_field_focus": "#150f2a",
+      "toolbar_field_text_focus": "#ffffff",
+      "toolbar_field_border_focus": "#ff5470",
+      "toolbar_field_highlight": "#6b3fb0",
+      "toolbar_field_highlight_text": "#ffffff",
+      "button_background_hover": "rgba(160,107,224,0.28)",
+      "button_background_active": "rgba(160,107,224,0.42)",
+      "popup": "#17112c",
+      "popup_text": "#f6f2ff",
+      "popup_border": "#3a2c66",
+      "popup_highlight": "#5a35a0",
+      "popup_highlight_text": "#ffffff",
+      "sidebar": "#120e24",
+      "sidebar_text": "#f6f2ff",
+      "sidebar_border": "#2c2150",
+      "sidebar_highlight": "#5a35a0",
+      "sidebar_highlight_text": "#ffffff",
+      "ntp_background": "#0e0b1c",
+      "ntp_card_background": "#1e1738",
+      "ntp_text": "#f6f2ff"
+    }
+  }
+}
